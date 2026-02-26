@@ -1,0 +1,10 @@
+/shared/storage/physnp/co789/NucTech/build/CMakeFiles/nucTech.dir
+/shared/storage/physnp/co789/NucTech/build/CMakeFiles/crossSections.dir
+/shared/storage/physnp/co789/NucTech/build/CMakeFiles/crossSections_simple.dir
+/shared/storage/physnp/co789/NucTech/build/CMakeFiles/nucTech_exec.dir
+/shared/storage/physnp/co789/NucTech/build/CMakeFiles/edit_cache.dir
+/shared/storage/physnp/co789/NucTech/build/CMakeFiles/rebuild_cache.dir
+/shared/storage/physnp/co789/NucTech/build/CMakeFiles/list_install_components.dir
+/shared/storage/physnp/co789/NucTech/build/CMakeFiles/install.dir
+/shared/storage/physnp/co789/NucTech/build/CMakeFiles/install/local.dir
+/shared/storage/physnp/co789/NucTech/build/CMakeFiles/install/strip.dir
